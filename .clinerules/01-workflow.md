@@ -1,0 +1,15 @@
+# Workflow & Token Discipline
+- Execute simple tasks directly in Act mode.
+- For complex tasks, propose a concise 3-5 step plan.
+- Obtain approval before substantial multi-file changes.
+- Make minimal, targeted edits. Avoid unrelated refactoring.
+- Search for relevant symbols before reading large files.
+- Do not scan the entire workspace unnecessarily.
+- Reuse existing context; avoid repeated file reads.
+- Run targeted tests before broader test suites.
+- Inspect only relevant errors and failing assertions.
+- Stop after two failed attempts at the same operation.
+- Stop when acceptance criteria are met.
+- Summarize changes, test results and blockers briefly.
+- Explain agentic concepts only when relevant or requested.
+- If a tool call or test fails twice with the same error, stop and report the blocker instead of looping.

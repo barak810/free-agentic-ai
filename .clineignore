@@ -1,0 +1,72 @@
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+credentials.json
+*service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+.netrc
+.npmrc
+
+# Git
+.git/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.ipynb_checkpoints/
+
+# Dependencies and build artifacts
+node_modules/
+build/
+dist/
+out/
+*.egg-info/
+coverage/
+htmlcov/
+.coverage
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Generated data and large artifacts
+datasets/raw/
+artifacts/
+*.gguf
+*.safetensors
+*.parquet
+*.sqlite
+*.sqlite3
+*.db
+
+# Archives and binaries
+*.zip
+*.7z
+*.tar
+*.gz
+*.exe
+*.dll
+*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
